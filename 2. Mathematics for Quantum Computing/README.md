@@ -1,1 +1,0 @@
-#Mathematics for Quantum Computing
